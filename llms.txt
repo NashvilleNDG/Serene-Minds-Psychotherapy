@@ -1,12 +1,12 @@
 # Serene Minds Psychotherapy
 
-> Licensed psychotherapy for Florida residents via secure, HIPAA-compliant telehealth. Founded by Faramroze (Fram) Sarkari, M.S., LMHC — a Licensed Mental Health Counselor and Qualified Clinical Supervisor with 20+ years of experience. Sessions in English, Gujarati, and Hindi. Self-pay rate: $150 per 50-minute session. Free 15-minute consultation available.
+> Licensed psychotherapy for Florida residents via secure, HIPAA-compliant telehealth. Founded by Faramroze (Fram) Sarkari, M.S., LMHC — a Licensed Mental Health Counselor and Qualified Clinical Supervisor with 20+ years of experience. Sessions in English, Gujarati, and Hindi. Self-pay rate: $150 per 50-minute session.
 
 ## Contact
 
 - Phone: (786) 972-7110
 - Email: info@serenemindspsychotherapy.com
-- Booking: https://calendly.com/serenemindspsychotherapy-info/free-consultation
+- Booking: https://calendly.com/serenemindspsychotherapy-info/appointment
 - Website: https://serenemindspsychotherapy.com/
 - Service area: State of Florida (telehealth only) — Miami, Fort Lauderdale, Tampa, Orlando, Jacksonville, and all Florida cities
 - Hours: Monday–Saturday, 8:00 AM – 8:00 PM ET
@@ -37,7 +37,6 @@ Depression (major, postpartum, seasonal, treatment-resistant, in pregnancy, in w
 ## Pricing & Payment
 
 - Standard rate: $150 per 50-minute session (self-pay)
-- Free 15-minute consultation
 - Payment: Visa, MasterCard, American Express, Discover, Zelle, HSA, FSA
 - Superbills provided for out-of-network insurance reimbursement
 
